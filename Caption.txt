@@ -1,0 +1,30 @@
+Facebook Content Strategy (Global Audience)
+
+Channel: Coding with Alif
+Topic: Sliding Login & Register Form (HTML, CSS, JS)
+
+Here are three different styles of Facebook posts you can use to promote your video or code to an international audience.
+
+Option 1: The "Educational/Value" Post
+
+Best for sharing in developer groups or on your page to show authority.
+
+Caption:
+🚀 Level Up Your UI Skills: Sliding Login & Register Form Tutorial
+
+Hey fellow developers! 👋
+
+Are you looking to add some modern flair to your web projects? I just built a sleek Sliding Login & Register Form using pure HTML, CSS, and Vanilla JavaScript. No heavy frameworks, just clean and responsive code.
+
+In this tutorial, you will learn:
+✅ How to structure a dual-form layout.
+✅ CSS transitions for smooth animations.
+✅ Simple JS logic to toggle between panels.
+
+Check out the full code and tutorial here:
+👇 https://github.com/pusatsolusi/login-register-slider-modern
+
+Let me know what you think in the comments! Happy coding! 💻
+
+#WebDevelopment #CodingTutorial #HTML #CSS #JavaScript #Frontend #CodingWithAlif #WebDesign #UIUX #Programming #Coding #Developer #Tech #JavaScript #HTML5 #CSS3
+#FrontendDevelopment #WebDesignTutorial #UIInspiration #CodeNewbie #100DaysOfCode #FreeCodeCamp #CodingWithAlif #VanillaJS #CleanCode

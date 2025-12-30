@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk & Daftar - Glass Style</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="shape"></div>
+    <div class="shape"></div>
+
+    <div class="wrapper">
+        <!-- Toggle Header -->
+        <div class="title-box">
+            <div class="slider" id="btn-slider"></div>
+            <!-- Menggunakan fungsi js_login dan js_register untuk menghindari konflik nama -->
+            <button type="button" class="toggle-btn active" onclick="js_login()">Masuk</button>
+            <button type="button" class="toggle-btn" onclick="js_register()">Daftar</button>
+        </div>
+
+        <div class="form-box">
+
+            <!-- Form Login -->
+            <!-- onsubmit="return false" mencegah reload halaman saat di-klik -->
+            <form id="login-form" class="input-group" onsubmit="handleLogin(event)">
+                <input type="email" class="input-field" placeholder="Email Anda" required>
+                <input type="password" class="input-field" placeholder="Kata Sandi" required>
+
+                <div class="check-box">
+                    <input type="checkbox"> <span>Ingat saya</span>
+                    <span style="margin-left: auto;"><a href="#">Lupa sandi?</a></span>
+                </div>
+
+                <button type="submit" class="submit-btn">Masuk Sekarang</button>
+
+                <div class="social-icons">
+                    <p>Atau masuk dengan</p>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </form>
+
+            <!-- Form Register -->
+            <form id="register-form" class="input-group" onsubmit="handleRegister(event)">
+                <input type="text" class="input-field" placeholder="Nama Lengkap" required>
+                <input type="email" class="input-field" placeholder="Email Anda" required>
+                <input type="password" class="input-field" placeholder="Kata Sandi" required>
+
+                <div class="check-box">
+                    <input type="checkbox" required> <span>Saya setuju dengan <a href="#">Syarat & Ketentuan</a></span>
+                </div>
+
+                <button type="submit" class="submit-btn">Daftar Akun</button>
+
+                <div class="social-icons">
+                    <p>Atau daftar dengan</p>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </form>
+
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
